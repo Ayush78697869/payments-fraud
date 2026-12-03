@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v5
@@ -34,3 +34,5 @@ jobs:
               NotebookClient(nb, timeout=180, kernel_name="python3").execute()
               print(path, "passed")
           PY
+      - name: Rebuild the result tables and charts
+        run: python make_report.py
