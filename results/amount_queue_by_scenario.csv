@@ -1,0 +1,4 @@
+scenario_id,scenario,total,queued,queued_pct
+1,Large amount rule,20,20,100.0
+2,Compromised terminal,154,5,3.25
+3,Customer amount shift,1057,637,60.26

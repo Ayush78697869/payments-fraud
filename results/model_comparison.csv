@@ -1,0 +1,13 @@
+k,policy,reviews,confirmed,precision_pct,count_recall_pct,value_capture_pct,terminal_hits,terminal_cases
+10,amount_minor,160,156,97.5,32.16,67.33,0,70
+10,customer_model,160,154,96.25,31.75,62.06,0,70
+10,plus_terminal,160,133,83.12,27.42,54.31,6,70
+25,amount_minor,400,233,58.25,48.04,82.96,0,70
+25,customer_model,400,252,63.0,51.96,82.33,0,70
+25,plus_terminal,400,239,59.75,49.28,78.77,12,70
+50,amount_minor,800,262,32.75,54.02,86.87,1,70
+50,customer_model,800,288,36.0,59.38,87.75,0,70
+50,plus_terminal,800,298,37.25,61.44,87.46,17,70
+100,amount_minor,1600,292,18.25,60.21,90.12,2,70
+100,customer_model,1600,311,19.44,64.12,89.93,2,70
+100,plus_terminal,1600,328,20.5,67.63,90.95,20,70
