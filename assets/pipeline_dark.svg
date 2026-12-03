@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 268" width="830" height="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Pipeline: payments, point in time features, three rankings, a daily review queue and metrics. Fraud outcomes arrive seven days later, feed the metrics, and feed terminal history only once released.">
+<rect width="830" height="268" fill="#0d1117"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#6e7681"/></marker></defs>
+<text x="0" y="20" font-size="15" font-weight="700" fill="#efefef">How a day is scored</text>
+<text x="0" y="40" font-size="12" fill="#9c9c9c">The queue is frozen before any outcome is read. Labels enter the features only after they are released.</text>
+<rect x="0" y="62" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="73.0" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Payments</text>
+<text x="73.0" y="107" text-anchor="middle" font-size="11.5" fill="#9c9c9c">42,705 rows</text>
+<text x="73.0" y="122" text-anchor="middle" font-size="11.5" fill="#9c9c9c">45 days</text>
+<rect x="171" y="62" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="244.0" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Features</text>
+<text x="244.0" y="107" text-anchor="middle" font-size="11.5" fill="#9c9c9c">point in time,</text>
+<text x="244.0" y="122" text-anchor="middle" font-size="11.5" fill="#9c9c9c">SQL window functions</text>
+<rect x="342" y="62" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="415.0" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Rankings</text>
+<text x="415.0" y="107" text-anchor="middle" font-size="11.5" fill="#9c9c9c">amount, customer,</text>
+<text x="415.0" y="122" text-anchor="middle" font-size="11.5" fill="#9c9c9c">customer + terminal</text>
+<rect x="513" y="62" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="586.0" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Review queue</text>
+<text x="586.0" y="107" text-anchor="middle" font-size="11.5" fill="#9c9c9c">top K a day,</text>
+<text x="586.0" y="122" text-anchor="middle" font-size="11.5" fill="#9c9c9c">frozen at day close</text>
+<rect x="684" y="62" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="757.0" y="87" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Metrics</text>
+<text x="757.0" y="107" text-anchor="middle" font-size="11.5" fill="#9c9c9c">precision, recall,</text>
+<text x="757.0" y="122" text-anchor="middle" font-size="11.5" fill="#9c9c9c">value queued</text>
+<line x1="149" y1="99.0" x2="167" y2="99.0" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="320" y1="99.0" x2="338" y2="99.0" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="491" y1="99.0" x2="509" y2="99.0" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="662" y1="99.0" x2="680" y2="99.0" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="513" y="192" width="146" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="586.0" y="217" text-anchor="middle" font-size="13" font-weight="600" fill="#efefef">Fraud outcomes</text>
+<text x="586.0" y="237" text-anchor="middle" font-size="11.5" fill="#9c9c9c">released 7 days</text>
+<text x="586.0" y="252" text-anchor="middle" font-size="11.5" fill="#9c9c9c">after each payment</text>
+<path d="M662 229.0 H757.0 V141" fill="none" stroke="#6e7681" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M510 229.0 H244.0 V141" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="378.5" y="220.0" text-anchor="middle" font-size="11.5" fill="#9c9c9c">only labels already released</text>
+<text x="714.0" y="220.0" text-anchor="middle" font-size="11.5" fill="#9c9c9c">scoring</text>
+</svg>
