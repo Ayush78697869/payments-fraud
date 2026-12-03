@@ -48,15 +48,12 @@ The full tables, the capacity sweep and the caveats are in [FINDINGS.md](FINDING
 
 ## How it works
 
-```mermaid
-flowchart LR
-    P["Payments<br/>42,705 rows, 45 days"] --> F["Point in time features<br/>SQL window functions"]
-    F --> R["Three rankings<br/>amount, customer, customer + terminal"]
-    R --> Q["Daily review queue<br/>top K, frozen at day close"]
-    Q --> M["Metrics<br/>precision, recall, value queued"]
-    O["Fraud outcomes<br/>arrive 7 days later"] --> M
-    O -.->|only labels already released| F
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline_dark.svg">
+    <img alt="Pipeline: payments, point in time features, three rankings, a daily review queue and metrics. Fraud outcomes are released seven days after each payment. They score the queue, and they enter terminal history only once released." src="assets/pipeline_light.svg" width="830">
+  </picture>
+</p>
 
 * **Features only see the past.** Customer payment counts and spending cover the previous seven days and exclude payments made in the same second.
 * **Labels arrive late.** Every fraud outcome is released seven days after the payment. Terminal fraud history counts only outcomes released strictly before the payment being scored.
