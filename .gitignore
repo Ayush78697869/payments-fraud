@@ -1,0 +1,16 @@
+.venv*/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+private/
+outputs/
+data/full/
+data/regenerated/
+.env
+.env.*
+*.sqlite
+*.duckdb
+mlruns/
+.DS_Store
