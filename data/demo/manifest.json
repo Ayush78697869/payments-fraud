@@ -1,0 +1,20 @@
+{
+  "source_url": "https://api.github.com/repos/Fraud-Detection-Handbook/fraud-detection-handbook/git/blobs/3af320f0098f23c11e7fb7ff8262d9cca59daffe",
+  "source_sha256": "3906c03740e37ecf1606f548fa937a2e8664127f76a54edad43d1bd64e9a731b",
+  "days": 45,
+  "customer_profiles": 500,
+  "terminals": 10000,
+  "customer_seed": 0,
+  "terminal_seed": 1,
+  "radius": 5,
+  "removed_nonpositive": 0,
+  "rows": 42705,
+  "first_day": "2018-04-01",
+  "python": "3.12.10",
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "sha256": {
+    "payments.csv": "0b185c7f3ccf621db52108a097a4d2bd10d741cdb39a74050a58719e360496d5",
+    "outcomes.csv": "dc5e98d9019dd4f6889ba9fac97c2529aa1ed4378b4276bcda00fb23012ae3c7"
+  }
+}

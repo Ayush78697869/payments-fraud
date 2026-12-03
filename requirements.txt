@@ -1,0 +1,8 @@
+# Optional exploration stage. The baseline needs no packages.
+pandas>=2.2,<4
+numpy>=1.26,<3
+duckdb>=1.1,<2
+matplotlib>=3.8,<4
+ipykernel>=6,<8
+pytest>=8,<10
+scikit-learn>=1.5,<2

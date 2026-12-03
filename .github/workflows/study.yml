@@ -1,0 +1,36 @@
+name: Development study
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Test time windows and daily ranking
+        run: |
+          python --version
+          python check_history.py
+          python -m unittest -v
+          python baseline.py --k 50
+      - name: Install analysis packages
+        run: |
+          python -m pip install -r requirements.txt nbclient nbformat
+          python -m pip check
+      - name: Compare SQL features and execute notebooks
+        run: |
+          python duckdb_parity.py
+          python - <<'PY'
+          import nbformat
+          from nbclient import NotebookClient
+          for path in ("01_explore.ipynb", "02_first_model.ipynb"):
+              nb = nbformat.read(path, as_version=4)
+              NotebookClient(nb, timeout=180, kernel_name="python3").execute()
+              print(path, "passed")
+          PY
